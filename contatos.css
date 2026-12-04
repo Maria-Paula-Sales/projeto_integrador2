@@ -1,0 +1,97 @@
+/* Formulário da página de contato */
+.contato {
+  width: min(90%, 900px);
+  margin: 50px auto;
+  padding: 30px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background-color: #111;
+  color: white;
+}
+
+.contato h2 {
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 26px;
+}
+
+.contato-descricao {
+  margin-bottom: 25px;
+  color: #aaa;
+  text-align: center;
+  font-size: 14px;
+}
+
+.contato-campos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.contato .campo {
+  min-width: 0;
+  margin-bottom: 18px;
+}
+
+.contato .campo label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.contato .campo input,
+.contato .campo select,
+.contato .campo textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  outline: none;
+  background-color: #222;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.contato .campo input:focus,
+.contato .campo select:focus,
+.contato .campo textarea:focus {
+  border-color: #00c853;
+}
+
+.contato .campo input::placeholder,
+.contato .campo textarea::placeholder {
+  color: #999;
+}
+
+.contato .campo textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.contato button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 5px;
+  background-color: #00c853;
+  color: #000;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contato button:hover {
+  background-color: #009e42;
+}
+
+@media (max-width: 600px) {
+  .contato {
+    padding: 20px;
+  }
+
+  .contato-campos {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

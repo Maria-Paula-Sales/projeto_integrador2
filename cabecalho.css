@@ -1,0 +1,145 @@
+body > header {
+    width: 100%;
+    background-color: #000;
+}
+
+.cabecalho {
+    width: 95%;
+    max-width: 1800px;
+    min-height: 180px;
+    margin: auto;
+    padding: 15px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+/* LOGO */
+
+.logo {
+    width: 280px;
+    height: 200px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* MENU */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    flex-shrink: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: #00c853;
+}
+
+/* PESQUISA */
+
+.pesquisa {
+    background-color: white;
+    width: 355px;
+    height: 57px;
+    border-radius: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0 20px;
+    flex-shrink: 0;
+}
+
+.pesquisa img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.pesquisa input {
+    border: none;
+    outline: none;
+    width: 100%;
+    min-width: 0;
+    font-size: 19px;
+    background: transparent;
+}
+
+/* ÍCONES */
+
+.icones {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-shrink: 0;
+}
+
+.icones a {
+    text-decoration: none;
+}
+
+.icones img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* Posição da pesquisa */
+.pesquisa {
+    margin-left: auto;
+}
+
+@media (max-width: 850px) {
+    .pesquisa {
+        margin-left: 0;
+    }
+}
+
+.cabecalho {
+  min-height: 120px;
+  padding: 0;
+}
+
+.logo {
+  width: 350px;
+  height: 120px;
+}
+
+nav {
+  gap: 42px;
+}
+
+nav a {
+  font-size: 21px;
+}
+
+.pesquisa {
+  width: 300px;
+  height: 48px;
+}
+
+.pesquisa img {
+  width: 28px;
+  height: 28px;
+}
+
+.pesquisa input {
+  font-size: 16px;
+}
+
+.icones img {
+  width: 38px;
+  height: 38px;
+}

@@ -1,0 +1,183 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Sora:wght@600;700;800&display=swap");
+
+.ofertas {
+  width: min(100% - 40px, 1000px);
+  margin: 0 auto;
+  padding: 50px 0 30px;
+  color: #fff;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Título e linhas */
+.ofertas .titulo-linha {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 50px;
+}
+
+.ofertas .titulo-linha h2 {
+  margin: 0;
+  color: #00c853;
+  font-family: "Sora", Arial, sans-serif;
+  font-size: clamp(20px, 3vw, 28px);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.ofertas .linha {
+  flex: 1;
+  height: 2px;
+  background: #fff;
+}
+
+/* Painéis */
+.ofertas .painel-ofertas {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 18px;
+  border: 2px solid #00c853;
+  border-radius: 24px;
+  background: linear-gradient(#00c853, #171c19);
+}
+
+.ofertas .painel-interno {
+  padding: 35px 20px 25px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Cards */
+.ofertas .ofertas-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px 20px;
+}
+
+.ofertas .oferta {
+  position: relative;
+  display: flex;
+  flex: 1 1 200px;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  max-width: 250px;
+  padding: 35px 15px 20px;
+  border: 2px solid #00c853;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #063b22, #0b0f0d);
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ofertas .oferta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgb(0 200 83 / 30%);
+}
+
+/* Selos */
+.ofertas .selo {
+  position: absolute;
+  top: -22px;
+  right: -14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 66px;
+  height: 66px;
+  padding: 5px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #00c853;
+  color: #0b0f0d;
+  font-size: 10px;
+  font-weight: 800;
+  text-align: center;
+  transform: rotate(12deg);
+}
+
+/* Imagens e textos */
+.ofertas .imagem-oferta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 150px;
+  padding: 8px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.ofertas .imagem-oferta img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.ofertas .oferta h3 {
+  margin: 4px 0;
+  color: #fff;
+  font-family: "Sora", Arial, sans-serif;
+  font-size: 17px;
+}
+
+.ofertas .oferta p {
+  margin: 0;
+  color: #dde3df;
+  font-size: 12px;
+}
+
+.ofertas .preco,
+.ofertas .confira {
+  color: #00c853;
+  font-family: "Sora", Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.ofertas .confira {
+  font-size: 15px;
+}
+
+/* Botões */
+.ofertas .oferta button {
+  width: 100%;
+  margin-top: auto;
+  padding: 9px 12px;
+  border: 2px solid #00a844;
+  border-radius: 20px;
+  background: #00c853;
+  color: #0b0f0d;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ofertas .oferta button:hover {
+  background: #00a844;
+}
+
+.ofertas .btn-icone {
+  margin-right: 8px;
+  padding-right: 8px;
+  border-right: 2px solid #006b2d;
+}
+
+/* Ajuste para celular */
+@media (max-width: 600px) {
+  .ofertas {
+    width: min(100% - 24px, 1000px);
+  }
+
+  .ofertas .painel-interno {
+    padding: 35px 15px 20px;
+  }
+
+  .ofertas .oferta {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+}

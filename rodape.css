@@ -1,0 +1,100 @@
+
+.rodape {
+    width: 100%;
+    background-color: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.rodape-conteudo {
+    width: 95%;
+    max-width: 1800px;
+    min-height: 200px;
+    margin: auto;
+    padding: 25px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+/* LOGO */
+
+.rodape-logo {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rodape-logo img {
+    width: 230px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* COLUNAS */
+
+.rodape-coluna {
+    flex: 1;
+    min-height: 110px;
+    padding-left: 25px;
+    border-left: 1px solid #444;
+}
+
+.rodape-coluna h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: white;
+}
+
+.rodape-coluna p,
+.rodape-coluna a {
+    display: block;
+    color: #ccc;
+    font-size: 15px;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.rodape-coluna a:hover {
+    color: #00c853;
+}
+
+.rodape-subtitulo {
+    margin-top: 20px;
+}
+
+/* DIREITOS RESERVADOS */
+
+.rodape-final {
+    width: 100%;
+    border-top: 1px solid #333;
+    padding: 15px;
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media screen and (max-width: 800px) {
+
+    .rodape-conteudo {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .rodape-logo {
+        width: 100%;
+    }
+
+    .rodape-coluna {
+        flex: none;
+        width: 45%;
+    }
+
+}
+
